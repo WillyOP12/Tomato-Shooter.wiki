@@ -1,1 +1,1 @@
-The **blue zombie** is a zombie that needs two swords to die. He is more resistant and blue because of a biological mutation.
+The **blue zombie** is a [zombie](https://github.com/WillyOP12/Tomato-Shooter/wiki/Zombies) that needs two swords to die. He is more resistant and blue because of a biological mutation.
