@@ -1,0 +1,1 @@
+The **blue zombie** is a zombie that needs two swords to die. He is more resistant and blue because of a biological mutation.
