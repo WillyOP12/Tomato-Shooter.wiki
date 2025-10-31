@@ -1,1 +1,1 @@
-The **zombies** are the enemy's of tomato, they will try to destroy his tomato garden, but tomato will throw them swords.
+The **zombies** are the enemy's of Tomato, they will try to destroy his tomato garden, but he will throw them swords.
