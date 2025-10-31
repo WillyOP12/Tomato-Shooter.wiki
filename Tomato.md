@@ -1,1 +1,1 @@
-**Tomato** is the protagonist of the game, he can throw wooden swords to the zombies to kill them.
+**Tomato** is the protagonist of the game, he can throw wooden swords to the zombies to kill them and protect his tomato garden.
