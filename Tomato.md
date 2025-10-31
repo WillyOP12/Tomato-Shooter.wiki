@@ -1,0 +1,1 @@
+**Tomato** is the protagonist of the game, he can throw wooden swords to the zombies to kill them.
